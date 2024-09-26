@@ -21,7 +21,8 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 ※静脈認証専用のフラッパーゲートとQRコード対応のフラッパーゲートがありますのでご注意ください。
 
 ※エレベーターが3カ所あり、入り口から一番奥のエレベータが26F行きになります。
-![Uploading image.png…]()
+![image]()
+<img src="https://github.com/ito-yu1/practice-git/blob/master/%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC%E5%89%8D.png" width="300">
 
 当日に何かありましたら xxx-xxxx-xxx (xxx) までご連絡ください。
 
