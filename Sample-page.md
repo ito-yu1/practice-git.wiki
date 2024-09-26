@@ -2,6 +2,17 @@
 
 [JR川崎タワー (Fujitsu Uvance Kawasaki Tower)]() 26F
 
+### 会場までのアクセス
+エレベーターが3カ所あり、入り口から一番奥のエレベーターが26F行きになります。
+<img src="https://github.com/ito-yu1/practice-git/blob/master/%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC%E5%89%8D.png" width="500">
+
+こちらの表示のあるエレベーターをご利用ください。
+<img src="https://github.com/ito-yu1/practice-git/blob/master/1000004317.jpg" width="500">
+
+
+<img src="https://github.com/ito-yu1/practice-git/blob/master/1000004315.jpg" width="500">
+
+
 ## 参加費用/Attendee fee
 Free/無料
 
@@ -21,8 +32,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 ※静脈認証専用のフラッパーゲートとQRコード対応のフラッパーゲートがありますのでご注意ください。
 
 ※エレベーターが3カ所あり、入り口から一番奥のエレベータが26F行きになります。
-![image]()
-<img src="https://github.com/ito-yu1/practice-git/blob/master/%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC%E5%89%8D.png" width="300">
+<img src="https://github.com/ito-yu1/practice-git/blob/master/%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC%E5%89%8D.png" width="500">
 
 当日に何かありましたら xxx-xxxx-xxx (xxx) までご連絡ください。
 
