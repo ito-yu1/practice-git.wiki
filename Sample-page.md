@@ -1,6 +1,6 @@
 ## 場所/Location
 
-[JR川崎タワー (Fujitsu Uvance Kawasaki Tower)](https://japan-technical-jamboree-episode-2.github.io/hosted-event/site/fujitsu-kawasaki.html) 26F
+[JR川崎タワー (Fujitsu Uvance Kawasaki Tower)]() 26F
 
 ## 参加費用/Attendee fee
 Free/無料
@@ -9,7 +9,7 @@ Free/無料
 
 必要（現地参加の場合のみ）/Needed if you atttend in physical
 
-[https://japan-technical-jamboree-episode-2.connpass.com/event/327149](https://japan-technical-jamboree-episode-2.connpass.com/event/327149/) から登録をお願いします。
+[https://japan-technical-jamboree-episode-2.connpass.com/event/327149]() から登録をお願いします。
 ご入力いただくメールアドレスに対してQRコードを送信しておりますが、届いていない方はご連絡をお願いします
 
 ## 現地入場方法ご案内
@@ -23,7 +23,7 @@ QRコードを使用しフラッパーゲート通過後、向かって左手の
 ※エレベーターが3カ所あり、入り口から一番奥のエレベータが26F行きになります。
 ![Uploading image.png…]()
 
-当日に何かありましたら 090-2636-7135 (守屋) までご連絡ください。
+当日に何かありましたら xxx-xxxx-xxx (xxx) までご連絡ください。
 
 26F 到着後にイベントカードをお渡しします。イベント中はカードを身に着けるようご協力お願いいたします。
 * 必要な場所以外に入室しないでください
