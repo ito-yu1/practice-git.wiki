@@ -5,17 +5,17 @@
 ### 会場までのアクセス
 エレベーターが3カ所あり、入り口から一番奥のエレベーターが26F行きになります。
 
-<img src="https://github.com/ito-yu1/practice-git/blob/master/%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC%E5%89%8D.png" width="500">
+<img src="https://github.com/ito-yu1/practice-git/images/blob/master/hall.png" width="500">
 
 こちらの表示のあるエレベーターをご利用ください。
 
-<img src="https://github.com/ito-yu1/practice-git/blob/master/1000004317.jpg" width="500">
+<img src="https://github.com/ito-yu1/practice-git/images/blob/master/elevator.jpg" width="500">
 
 
 26Fに到着したら、セキュリティドアがあります。スタッフが内側からドアを開けますのでお待ちください。
 スタッフ不在の場合は、お手数ですが以下にご連絡ください。
 
-<img src="https://github.com/ito-yu1/practice-git/blob/master/1000004315.jpg" width="500">
+<img src="https://github.com/ito-yu1/practice-git/blob/master/26f.jpg" width="500">
 
 
 ## 参加費用/Attendee fee
